@@ -6,7 +6,6 @@ import com.example.network.model.repository.UserModel
 import io.github.jan.supabase.auth.auth
 import android.util.Log
 import com.example.network.data.dto.mapper.network.repositoryImpl.toData
-import io.github.jan.supabase.auth.auth
 import io.github.jan.supabase.auth.providers.builtin.Email
 import io.github.jan.supabase.postgrest.from
 
